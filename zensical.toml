@@ -24,6 +24,7 @@ generator = false
 
 [project.theme]
 language = "en"
+custom_dir = "overrides"
 icon.repo = "fontawesome/brands/github"
 features = [
   "content.code.copy",
